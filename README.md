@@ -1,101 +1,231 @@
+
+<!-- ================================================== -->
+<!--                   PRESENTACIÓN                     -->
+<!-- ================================================== -->
+
 <p align="center">
-  <img src="https://yp-soluciones.com/yp/rulo/banner_git.gif" alt="Raúl Tovar — Analista de Datos | Desarrollador Web" />
+  <img
+    src="https://yp-soluciones.com/yp/rulo/banner_git.gif"
+    alt="Raúl Tovar | Datos, Software y Tecnología"
+    width="100%"
+  />
 </p>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=0E5573&center=true&vCenter=true&width=700&lines=Transformando+datos+en+decisiones;Python+%7C+SQL+%7C+Tableau+%7C+ETL;Data+Analytics+%26+Business+Intelligence;Automatización+y+Visualización+de+Datos" alt="Typing SVG" />
+<h1 align="center">Raúl Tovar</h1>
 
-</div>
+<h3 align="center">
+  Analista de Datos · Desarrollador de Software · Docente
+</h3>
+
+<p align="center">
+  Ingeniería en Tecnologías de la Información y Comunicación
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/raultovarv">
+    <img src="https://img.shields.io/badge/LinkedIn-0E5573?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:raul.tovarv@gmail.com">
+    <img src="https://img.shields.io/badge/Contacto-0E5573?style=flat-square&logo=gmail&logoColor=white" alt="Correo electrónico"/>
+  </a>
+  <a href="https://github.com/RulTovar">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+---
 
 ## Sobre mí
 
-Soy un **Analista de Datos** con formación en ingeniería en Tecnologías de la Información y Comunicación y experiencia previa como **Desarrollador Web**.
+Soy ingeniero en Tecnologías de la Información y
+Comunicación, con experiencia en desarrollo de software,
+análisis de datos y docencia tecnológica.
 
-Combino programación, bases de datos y análisis de datos para transformar información en soluciones útiles y accionables. Mi experiencia en desarrollo web me permite comprender el ciclo completo del dato:
+Mi perfil combina programación, bases de datos,
+pensamiento analítico y resolución de problemas para
+desarrollar soluciones que optimicen procesos y
+faciliten la toma de decisiones.
+
+Me interesa comprender el ciclo completo de la
+información: desde su generación y almacenamiento
+hasta su transformación, análisis y visualización.
+
+Actualmente, estoy fortaleciendo mis competencias
+en análisis de datos, inteligencia de negocios e
+ingeniería de datos, integrando mi experiencia en
+desarrollo de software con soluciones orientadas
+a generar valor.
+
+---
+
+## Áreas de especialización
+
+| Área | Enfoque |
+| :--- | :--- |
+| Análisis de datos | Limpieza, transformación y análisis exploratorio de información. |
+| Inteligencia de negocios | Visualización, dashboards e indicadores de desempeño. |
+| Desarrollo de software | Aplicaciones web y soluciones basadas en bases de datos. |
+| Automatización | Optimización de procesos, reportes y flujos de información. |
+| Docencia tecnológica | Enseñanza de programación y formación de competencias digitales. |
+
+---
+
+## Enfoque tecnológico
+
+Mi objetivo es conectar el desarrollo de software
+con el aprovechamiento estratégico de los datos.
 
 ```mermaid
 flowchart LR
-A[Frontend / Backend] --> B[Base de Datos]
-B --> C[ETL y Limpieza]
-C --> D[Análisis]
-D --> E[Dashboards e Insights]
+    A["Sistemas y fuentes"] --> B["Bases de datos"]
+    B --> C["Transformación"]
+    C --> D["Análisis"]
+    D --> E["Visualización"]
+    E --> F["Decisiones"]
+
+    classDef primary fill:#0E5573,stroke:#0E5573,color:#FFFFFF
+    class A,B,C,D,E,F primary
 ```
 
-📌 Me enfoco en:
-
-* Construcción de dashboards estratégicos y KPIs.
-* Automatización de procesos ETL y reportes.
-* Limpieza y análisis exploratorio de datos.
-* Optimización de consultas SQL y flujos de información.
-* Toma de decisiones basada en datos.
-
 ---
 
-# 🛠️ Tech Stack
+## Tecnologías y herramientas
 
-<div align="center">
+### Programación
 
-### Lenguajes
+<p>
+  <img src="https://skillicons.dev/icons?i=python,php,js" alt="Python, PHP y JavaScript"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,mysql,php,javascript,postgresql,html,css,bootstrap" />
+### Bases de datos
 
-### Data Analytics
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL y PostgreSQL"/>
+</p>
 
-<br>
+SQL · Bases de datos relacionales · Consultas y
+transformación de información.
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge\&logo=Tableau\&logoColor=white)
+### Análisis y visualización de datos
 
-### ⚙️ Herramientas
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/>
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white" alt="Tableau"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=git,vscode" />
+### Desarrollo web
 
-</div>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php" alt="Desarrollo web"/>
+</p>
 
----
+### Herramientas de desarrollo
 
-# 🎯 Objetivo Profesional
-
-Busco desarrollarme en áreas de:
-
-* Data Analytics
-* Business Intelligence
-* Automatización de procesos
-* ETL y transformación de datos
-* Visualización y storytelling con datos
-
----
-
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=RulTovar&theme=default&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=RulTovar&theme=default&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=RulTovar&theme=default&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
-
-# 📫 Contacto
-
-<p align="center">
-
-<a href="https://linkedin.com/in/raultovarv">
-  <img src="https://img.shields.io/badge/LinkedIn-Raúl%20Tovar-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-
-<a href="mailto:raul.tovarv@gmail.com">
-  <img src="https://img.shields.io/badge/Correo-raul.tovarv%40gmail.com-red?style=for-the-badge&logo=gmail"/>
-</a>
-
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub y Visual Studio Code"/>
 </p>
 
 ---
 
-[![](https://komarev.com/ghpvc/?username=RulTovar&icon=0)](https://visitcount.itsvg.in)
+## Portafolio de proyectos
+
+Mi trabajo se orienta al desarrollo de soluciones
+tecnológicas aplicadas a problemas reales, principalmente
+en las siguientes áreas:
+
+- Análisis y visualización de datos.
+- Desarrollo de aplicaciones web.
+- Automatización de procesos.
+- Gestión y explotación de bases de datos.
+- Soluciones tecnológicas para el sector educativo.
+
+[Explorar mis repositorios](https://github.com/RulTovar?tab=repositories)
+
+<!--
+Incorporar proyectos destacados conforme se documenten.
+
+### Nombre del proyecto
+
+Descripción del problema, solución implementada
+y resultados obtenidos.
+
+Tecnologías:
+Repositorio:
+Demostración:
+-->
 
 ---
 
+## Desarrollo profesional
+
+Actualmente, mi aprendizaje se centra en consolidar
+mis habilidades analíticas y evolucionar hacia la
+ingeniería de datos.
+
+| Área de aprendizaje | Enfoque |
+| :--- | :--- |
+| SQL avanzado | Consultas analíticas y optimización. |
+| Python | Procesamiento de datos y automatización. |
+| Ingeniería de datos | Procesos ETL e integración de información. |
+| Inteligencia de negocios | Indicadores, dashboards y comunicación de resultados. |
+| Arquitectura de datos | Modelado y almacenamiento de información. |
+| Inglés técnico | Comunicación profesional y documentación tecnológica. |
+
+---
+
+## Actividad en GitHub
+
 <div align="center">
-  <i>“De construir sistemas a analizar los datos que los alimentan.”</i><br>
-  <i>Enfocado en generar valor mediante datos limpios y visualizaciones claras.</i>
+
+  <img
+    width="48%"
+    src="https://github-readme-stats.shion.dev/api?username=RulTovar&show_icons=true&hide_border=true&title_color=0E5573&icon_color=0E5573&theme=transparent"
+    alt="Estadísticas de GitHub"
+  />
+
+  <img
+    width="48%"
+    src="https://github-readme-stats.shion.dev/api/top-langs/?username=RulTovar&layout=compact&hide_border=true&title_color=0E5573&theme=transparent"
+    alt="Lenguajes más utilizados"
+  />
+
 </div>
+
+---
+
+## Colaboración y oportunidades
+
+Estoy interesado en colaborar en proyectos que integren
+tecnología, datos y soluciones de negocio.
+
+- Análisis de datos e inteligencia de negocios.
+- Desarrollo de aplicaciones y sistemas web.
+- Automatización de procesos y reportes.
+- Soluciones basadas en Python y SQL.
+- Proyectos tecnológicos y educativos.
+
+**Abierto a oportunidades remotas y proyectos freelance.**
+
+<p align="center">
+  <a href="https://linkedin.com/in/raultovarv">
+    <img src="https://img.shields.io/badge/LinkedIn-Conectar-0E5573?style=flat-square&logo=linkedin&logoColor=white" alt="Conectar en LinkedIn"/>
+  </a>
+  <a href="mailto:raul.tovarv@gmail.com">
+    <img src="https://img.shields.io/badge/Correo-Contactar-0F172A?style=flat-square&logo=gmail&logoColor=white" alt="Enviar correo"/>
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <strong>Datos · Software · Conocimiento</strong>
+</p>
+
+<p align="center">
+  <i>
+    Transformando datos, desarrollando soluciones
+    y compartiendo conocimiento.
+  </i>
+</p>
