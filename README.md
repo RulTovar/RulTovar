@@ -1,6 +1,8 @@
-
-<!-- IDENTIDAD PROFESIONAL -->
-
+<p align="center">
+  <img src="./assets/logo.png"
+       width="120"
+       alt="RulTovar"/>
+</p>
 <h1 align="center">Raúl Tovar</h1>
 
 <h3 align="center">
